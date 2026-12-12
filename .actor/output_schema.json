@@ -1,0 +1,12 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema for Actor Allrecipes Scraper",
+    "properties": {
+        "recipes": {
+            "type": "string",
+            "title": "Recipes",
+            "description": "Scraped recipes with ingredients, directions, times, rating and calories",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        }
+    }
+}
